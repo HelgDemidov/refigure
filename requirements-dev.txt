@@ -4,7 +4,7 @@
 #   mypy refigure
 #   pytest --cov --cov-report=term-missing
 -r requirements.txt
-ruff==0.17.3
+ruff==0.17.6
 mypy==2.4.1
 pytest==9.2.0
 pytest-cov==7.1.0
@@ -13,7 +13,7 @@ types-openpyxl==3.1.5.20260827
 # ImportError + capability flag, not a pip extra — same pattern already proven
 # in the source pipeline). Installed here so the dev/test environment covers that code path;
 # NOT declared as a hard dependency of any published extra.
-mermaidx==0.10.1
+mermaidx==0.11.3
 hypothesis==6.168.5
 # mcp — pulled in for the dev/test environment same as mermaidx above (not
 # a hard dependency of any extra except [mcp] itself); pins anyio/starlette/
@@ -25,4 +25,4 @@ mcp==2.3.0
 # anthropic 1.0.0 it arrived only by transitive accident (anthropic==0.122.0
 # required classic httpx<1); anthropic 1.0.0 switched to httpx2 too, so this
 # needs to be declared explicitly now instead of relying on that.
-httpx==0.28.1
+httpx==0.29.0
